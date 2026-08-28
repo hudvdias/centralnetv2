@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "title": "Informativo",
+      "id": "88duimDbjx8"
+    },
+    {
+      "title": "Cadastro",
+      "id": "04-HdOc-AgE"
+    },
+    {
+      "title": "Cancelamento de Plano",
+      "id": "XutK2Rxa2QQ"
+    },
+    {
+      "title": "Canais Digitais",
+      "id": "pU5JU3JJtRA"
+    },
+    {
+      "title": "Cobrança",
+      "id": "rLUgcpSdFrM"
+    },
+    {
+      "title": "Colaboradores - Central",
+      "id": "CkSwVKy56Yk"
+    },
+    {
+      "title": "Comercial",
+      "id": "OLwes__1Aj0"
+    }
+  ],
+  "posts": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
